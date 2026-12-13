@@ -1,5 +1,5 @@
 This is Feature 2 Branch.
 
-I am learning GitHub.
+My name is Ayush.
 
-This is my second feature.
+I am learning Git and GitHub.
